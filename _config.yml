@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Sayantan Roy"
 title_separator          : "-"
 name                     : &name "Sayantan Roy"
-description              : &description "Economics Phd Student @Purdue University"
+description              : &description "Economics PhD candidate at Purdue University"
 url                      : https://SayantanHRoy.github.io  # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "SayantanHRoy/SayantanHRoy.github.io"
@@ -78,7 +78,7 @@ analytics:
 author:
   name             : "Sayantan Roy"
   avatar           : "profile.jpg"
-  bio              : "5th-year Economics PhD Student @Daniels School of Business"
+  bio              : "Economics PhD candidate, Purdue University"
   location         : "West Lafayette, IN"
   email            : "roy175-at-purdue-dot-edu"
   github           : "SayantanHRoy"
@@ -98,7 +98,7 @@ author:
       url: "https://business.purdue.edu/phd/programs/economics/home.php"
     - label: "CV"
       icon: "fas fa-fw fa-file-pdf"
-      url: "https://github.com/SayantanHRoy/CV/blob/main/CV_updated_SayantanRoy.pdf"
+      url: "/files/Sayantan-Roy-CV.pdf"
 # Reading Files
 include:
   - .htaccess
